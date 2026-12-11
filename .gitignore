@@ -1,0 +1,14 @@
+﻿__MACOSX/
+.DS_Store
+.venv/
+venv/
+.env
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+*.zip
+data/quotes.csv
+data/requests.csv
+!data/plans.csv
+!data/**/manifest.json
